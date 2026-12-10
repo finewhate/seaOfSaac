@@ -1,0 +1,52 @@
+local mod = RegisterMod("Hornet In Isaac", 1)
+local sfx = SFXManager()
+
+local barbedBracelet = Isaac.GetItemIdByName("Barbed Bracelet")
+local magnetiteDice = Isaac.GetItemIdByName("Magnetite Dice")
+local applyingExtraDamage = false
+local MDLuck = 1
+local MDChance = 0.25
+__eidItemDescriptions = __eidItemDescriptions or {}
+__eidItemDescriptions[barbedBracelet] = "↑ Damage x1.5 #↓ x2 Damage Taken"
+__eidItemDescriptions[magnetiteDice] = "↑ +1 Luck #25% chance to block incoming attacks #Blocked attacks still trigger on-hit effects"
+
+
+function mod:EvaluateCache(player, cacheFlag)
+    if cacheFlag == CacheFlag.CACHE_DAMAGE and player:HasCollectible(barbedBracelet) then
+        player.Damage = player.Damage * 1.5
+    end
+    if cacheFlag == CacheFlag.CACHE_LUCK then
+        local MDCount = player:GetCollectibleNum(magnetiteDice, 1)
+        local addedLuck = MDLuck * MDCount
+        player.Luck = player.Luck + addedLuck
+    end
+end
+
+function mod:OnPlayerTakeDmg(ent, amount, flags, source, countdown)
+    if flags & DamageFlag.DAMAGE_FAKE ~= 0 then return nil end
+    if applyingExtraDamage then return nil end
+    local player = ent:ToPlayer()
+        if player:HasCollectible(magnetiteDice) then 
+        local rng = player:GetCollectibleRNG(magnetiteDice)
+        if rng:RandomFloat() < MDChance then
+            local newFlags = flags | DamageFlag.DAMAGE_FAKE
+            sfx:Play(277)
+            player:TakeDamage(amount, newFlags, source, countdown)
+            return false
+        end
+        
+    end
+    if player:HasCollectible(barbedBracelet) then 
+        applyingExtraDamage = true
+        player:TakeDamage(amount * 2, flags, source, countdown)
+        applyingExtraDamage = false
+        return false
+    end
+    return nil
+end
+
+
+mod:AddCallback(ModCallbacks.MC_ENTITY_TAKE_DMG, mod.OnPlayerTakeDmg, EntityType.ENTITY_PLAYER)
+
+mod:AddCallback(ModCallbacks.MC_EVALUATE_CACHE, mod.EvaluateCache)
+
