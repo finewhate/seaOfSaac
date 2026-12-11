@@ -1,8 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <metadata>
-	<name>SilkSaac</name>
-	<directory>hornetinisaac</directory>
-	<description/>
-	<version>1.0</version>
-	<visibility/>
+    <name>SilkSaac</name>
+    <directory>hornetinisaac</directory>
+    <id>3853865151</id>
+    <description>SEA OF SORROW TOMORROW WOOOOOOOOOOOOOO</description>
+    <version>1.2</version>
+    <visibility>Friends Only</visibility>
+    <tag id="Lua"/>
+    <tag id="Items"/>
 </metadata>
-

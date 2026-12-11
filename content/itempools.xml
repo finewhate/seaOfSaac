@@ -1,30 +1,40 @@
 <ItemPools>
     <Pool Name="treasure">
         <Item Name="Barbed Bracelet" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
     </Pool>
     <Pool Name="secret">
         <Item Name="Barbed Bracelet" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
         <Item Name="Magnetite Dice" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
     </Pool>
     <Pool Name="redChest">
         <Item Name="Barbed Bracelet" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
     </Pool>
     <Pool Name="greedShop">
         <Item Name="Barbed Bracelet" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
     </Pool>
     <Pool Name="shop">
         <Item Name="Magnetite Dice" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
     </Pool>
     <Pool Name="beggar">
         <Item Name="Magnetite Dice" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
     </Pool>
     <Pool Name="keyMaster">
         <Item Name="Magnetite Dice" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
     </Pool>
     <Pool Name="craneGame">
         <Item Name="Magnetite Dice" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
     </Pool>
     <Pool Name="oldChest">
         <Item Name="Magnetite Dice" Weight="1" DecreaseBy="1" RemoveOn="0.1">
+        </Item>
     </Pool>
 </ItemPools>
