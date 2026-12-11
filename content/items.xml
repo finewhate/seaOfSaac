@@ -10,4 +10,5 @@
     </passive>
     <!--Beat Delirium, +2 Soul Hearts, +1 Eternal Heart, Immune to Slow and Darkness, x2 DMG against Champions-->
     <passive id="3" name="Everbloom" gfx="everbloom.png" description="Repel the darkness and void" quality="4">
+    </passive>
 </items>
