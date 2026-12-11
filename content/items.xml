@@ -1,14 +1,14 @@
 <items gfxroot="gfx/items/" deathanm2="gfx/death_items.anm2" version="1">
-    <!--Defeat Mom's Heart, +1 Heart, 1/3 Spiderbaby, GRID_SPIDERWEB and CREEP_WHITE give Speed and Tears Up-->
-    <passive id="4" name="Silk Heart" gfx="silk_heart.png" description="HP up + Webs strengthen you" quality="3">
-    </passive>
     <!--Defeat Satan, x1.5 DMG x2 DMG Taken-->
     <passive id="1" name="Barbed Bracelet" gfx="barbed_bracelet.png" description="Let punishment be your wrath" quality="2" cache="damage"> 
     </passive>
     <!--Beat Greed Mode, +1 Luck, 25% damage block-->
     <passive id="2" name="Magnetite Dice" gfx = "magnetite_dice.png" description="May your luck burst forth" quality="2" cache="luck">
     </passive>
+    <!--Defeat Mom's Heart, +1 Heart, 1/3 Spiderbaby, GRID_SPIDERWEB and CREEP_WHITE give Speed and Tears Up-->
+    <passive id="3" name="Silk Heart" gfx="silk_heart.png" description="HP up + Webs strengthen you" quality="3">
     <!--Beat Delirium, +2 Soul Hearts, +1 Eternal Heart, Immune to Slow and Darkness, x2 DMG against Champions-->
-    <passive id="3" name="Everbloom" gfx="everbloom.png" description="Repel the darkness and void" quality="4">
+    </passive>
+    <passive id="4" name="Everbloom" gfx="everbloom.png" description="Repel the darkness and void" quality="4">
     </passive>
 </items>
